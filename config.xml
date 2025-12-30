@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+  <server>
+    <host>26.204.64.126</host>
+    <port>1337</port>
+  </server>
+</config>
